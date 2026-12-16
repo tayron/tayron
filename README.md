@@ -4,7 +4,6 @@
 
 - 🎓 Pós-graduado em **Arquitetura de Software Distribuído** pela **PUC Minas**
 - 🏅 Certificado em **Disciplined Agile** (*Disciplined Agile Consortium*)
-- 💼 Sócio na **[Hospeda App Soluções](https://www.hospeda.app)**
 - 🧩 Foco em **Golang**, **TypeScript / Node.js**, **PHP**, **Clean Architecture**, **DDD**, **Arquitetura Hexagonal**, **Event-Driven Architecture (EDA)**, **Microsserviços** e **Cloud (AWS / Docker / Observabilidade)**
 
 ---
